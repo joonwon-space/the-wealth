@@ -17,18 +17,18 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@base-ui/react": "^1.9.0",
+    "@base-ui/react": "^1.10.0",
     "@dnd-kit/core": "^6.3.1",
     "@dnd-kit/sortable": "^10.0.0",
     "@dnd-kit/utilities": "^3.2.2",
     "@sentry/nextjs": "^10.75.0",
-    "@tanstack/query-persist-client-core": "^5.108.8",
-    "@tanstack/query-sync-storage-persister": "^5.108.8",
-    "@tanstack/react-query": "^5.108.8",
-    "@tanstack/react-query-devtools": "^5.108.8",
+    "@tanstack/query-persist-client-core": "^5.108.9",
+    "@tanstack/query-sync-storage-persister": "^5.108.9",
+    "@tanstack/react-query": "^5.108.9",
+    "@tanstack/react-query-devtools": "^5.108.9",
     "@tanstack/react-table": "^8.21.3",
     "@use-gesture/react": "^10.3.1",
-    "axios": "^1.22.0",
+    "axios": "^1.23.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "lightweight-charts": "^5.4.0",
@@ -43,7 +43,7 @@
     "sonner": "^2.0.8",
     "tailwind-merge": "^3.7.3",
     "tw-animate-css": "^1.5.0",
-    "zustand": "^5.1.0"
+    "zustand": "^5.1.1"
   },
   "devDependencies": {
     "@commitlint/cli": "^20.5.0",
